@@ -11,10 +11,15 @@
     "check-types": "next typegen && tsc --noEmit"
   },
   "dependencies": {
+    "@ai-sdk/react": "^4.0.216",
     "@repo/ui": "*",
+    "@tailwindcss/postcss": "^4.3.5",
+    "ai": "^7.1.20",
     "next": "16.3.8",
+    "postcss": "^8.5.23",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@repo/eslint-config": "*",
